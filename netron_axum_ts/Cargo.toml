@@ -1,11 +1,11 @@
 [package]
 name = "netron_axum_ts"
 description = "Generate TypeScript TRPC client code from Axum Rust server code."
-version = "0.0.1"
+version = "0.0.2"
 edition = "2021"
 license = "MIT OR Apache-2.0"
 keywords = ["axum"]
-repository = "https://github.com/netrondev/netron-axum/netron_axum_ts"
+repository = "https://github.com/netrondev/netron-axum"
 categories = [
     "development-tools",
     "compilers",
