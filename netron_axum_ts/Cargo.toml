@@ -6,7 +6,13 @@ edition = "2021"
 license = "MIT OR Apache-2.0"
 keywords = ["axum"]
 repository = "https://github.com/netrondev/netron-axum/netron_axum_ts"
-categories = ["tools", "ts", "generator", "trpc", "codegen", "axum"]
+categories = [
+    "development-tools",
+    "compilers",
+    "web-programming",
+    "command-line-utilities",
+    "parser-implementations",
+]
 
 [[bin]]
 name = "netron-axum-ts"
