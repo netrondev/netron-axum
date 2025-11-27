@@ -1,0 +1,23 @@
+[package]
+name = "netron_axum_ts"
+description = "Generate TypeScript TRPC client code from Axum Rust server code."
+version = "0.0.1"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+keywords = ["axum"]
+repository = "https://github.com/netrondev/netron-axum/netron_axum_ts"
+categories = ["tools", "ts", "generator", "trpc", "codegen", "axum"]
+
+[[bin]]
+name = "netron-axum-ts"
+path = "src/main.rs"
+
+[dependencies]
+syn = { version = "2", features = ["full", "parsing", "visit"] }
+quote = "1"
+proc-macro2 = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+clap = { version = "4", features = ["derive"] }
+anyhow = "1"
+walkdir = "2"
